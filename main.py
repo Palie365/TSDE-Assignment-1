@@ -61,7 +61,7 @@ def part1_3(data):
 
     #estimate sigma_e
     mu_res = np.mean(residuals)
-    sigma_hat = np.mean((residuals - mu_res)**2)
+    sigma_hat = np.sqrt(np.mean((residuals - mu_res)**2))
 
     print("Part 1.3:")
     print(f"Estimated phi: {phi_hat:.4f}")
@@ -202,3 +202,4 @@ if __name__ == "__main__":
     part2_3(data)
 
     part2_4()
+
